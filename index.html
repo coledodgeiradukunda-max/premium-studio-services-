@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Premium Studio Services — Photographie, vidéo et événements</title>
+<meta name="claude:search" content="Site vitrine d’un studio de photographie, vidéographie et production d’événements au Burundi. On y voit les services, le portfolio, les événements à venir avec compte à rebours et les liens de diffusion en direct, et on peut demander un devis par WhatsApp. Style éditorial noir, rouge et or.">
+<meta name="description" content="Premium Studio Services: photographie, vidéo, mariages, cérémonies de dot, deuil, diffusion en direct et production d’événements. Contact WhatsApp +257 62 89 67 87.">
+<link rel="icon" href="assets/logo.png"><meta property="og:title" content="Premium Studio Services"><meta property="og:image" content="https://premiumstudioservices.pages.dev/assets/faire-part.jpg"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--bg2:#141414;--tx:#f4f1ec;--mu:#a8a39b;--red:#e10600;--gold:#c9a45c;--ln:#2a2a2a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+a{color:inherit}img,video{max-width:100%;display:block}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}section{padding:96px 0}
+h2{font-size:clamp(34px,5vw,54px);margin-bottom:14px}.lead{color:var(--mu);max-width:56ch}
+.btn{display:inline-block;padding:13px 24px;border:1px solid var(--gold);color:var(--tx);text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;background:none;font-family:inherit}
+.btn.r{background:var(--red);border-color:var(--red)}.btn:hover{background:var(--gold);color:#000;border-color:var(--gold)}.btn.r:hover{background:#fff;color:#000;border-color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(10,10,10,.88);backdrop-filter:blur(10px);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{background:#fff;padding:3px 10px;border-radius:2px}.logo img{height:36px}
+nav{display:flex;gap:26px;align-items:center}nav a{text-decoration:none;font-size:14px;color:var(--mu)}nav a:hover{color:var(--tx)}
+#mb{display:none;background:none;border:1px solid var(--ln);color:var(--tx);padding:8px 12px;font:inherit}
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;background:radial-gradient(ellipse at 75% 30%,rgba(225,6,0,.22),transparent 55%),radial-gradient(ellipse at 20% 90%,rgba(201,164,92,.12),transparent 50%),var(--bg);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,.035) 79px 80px);pointer-events:none}
+.hero .w{position:relative;z-index:1;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(46px,8vw,104px);letter-spacing:-.01em}.hero h1 em{color:var(--gold)}
+.hero p{color:var(--mu);max-width:48ch;margin:22px 0 32px;font-size:18px}.row{display:flex;gap:14px;flex-wrap:wrap}
+.reel{justify-self:center;width:min(280px,70vw);aspect-ratio:9/16;border:1px solid var(--gold);padding:8px;background:#000;box-shadow:0 0 0 1px #000,0 30px 80px rgba(225,6,0,.25)}
+.reel video{width:100%;height:100%;object-fit:cover}
+.alt{background:var(--bg2)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}.about p{color:var(--mu);margin:0 0 16px}
+.stats{display:flex;gap:34px;margin-top:26px;flex-wrap:wrap}.stats b{font:500 40px 'Cormorant Garamond',serif;color:var(--gold);display:block;line-height:1}.stats span{font-size:13px;color:var(--mu)}
+.sv{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);margin-top:40px}
+.sv div{background:var(--bg);padding:28px 26px;display:flex;flex-direction:column;gap:10px}.sv h3{font-size:25px}.sv p{margin:0;color:var(--mu);font-size:15px;flex:1}
+.sv a{color:var(--gold);font-weight:600;font-size:14px;text-decoration:none}.sv a:hover{color:var(--red)}
+.sv div.g{border-top:2px solid var(--gold)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0}.chips button{background:none;border:1px solid var(--ln);color:var(--mu);padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}.chips button[aria-pressed=true]{border-color:var(--gold);color:var(--tx);background:rgba(201,164,92,.12)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pi{aspect-ratio:4/3;border:1px solid var(--ln);background:linear-gradient(135deg,#1a1a1a,#0f0f0f);position:relative;overflow:hidden;padding:0;color:var(--tx);cursor:default;text-align:left;font:inherit}
+.pi.has{cursor:zoom-in;border-color:var(--gold)}.pi img{width:100%;height:100%;object-fit:cover}
+.pi span{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:14px}
+.pi.em{display:flex;align-items:center;justify-content:center;color:#5d5a55;font-size:14px}
+.ev{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;margin-top:36px}
+.ev img{border:1px solid var(--gold);width:100%}
+.cd{display:flex;gap:12px;margin:22px 0}.cd div{border:1px solid var(--ln);padding:12px 16px;min-width:74px;text-align:center}.cd b{font:500 38px 'Cormorant Garamond',serif;display:block;line-height:1;color:var(--gold)}.cd small{font-size:12px;color:var(--mu)}
+.ev h3{font-size:36px;margin-bottom:8px}.ev p{color:var(--mu);margin:0 0 6px}
+.cta{text-align:center;background:linear-gradient(180deg,var(--bg),#1a0605 60%,var(--bg))}.cta h2{font-size:clamp(34px,6vw,68px);max-width:16ch;margin:0 auto 12px}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:30px;text-align:left}
+form{display:grid;gap:12px}input,textarea,select{width:100%;background:#000;border:1px solid var(--ln);color:var(--tx);padding:13px;font:inherit}
+.ci a{display:block;color:var(--tx);text-decoration:none;padding:12px 0;border-bottom:1px solid var(--ln)}.ci small{color:var(--mu);display:block}
+footer{padding:34px 0;border-top:1px solid var(--ln);color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:40;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}#lb.on{display:flex}#lb img{max-height:92vh;max-width:96vw;object-fit:contain}
+@media(max-width:820px){section{padding:68px 0}.hero .w,.about,.ev,.ct{grid-template-columns:1fr}.reel{order:-1;width:200px}#mb{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 22px;align-items:flex-start;border-bottom:1px solid var(--ln)}nav.on{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#top" aria-label="Premium Studio Services"><img src="assets/logo.png" alt="Premium Studio Services"></a>
+<button id="mb" aria-expanded="false">Menu</button>
+<nav id="nav"><a href="#apropos">À propos</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#evenements">Événements</a><a href="#contact">Contact</a><a class="btn r" href="#contact">Devis</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="w"><div>
+<h1>We Capture Moments. <em>We Create Memories.</em></h1>
+<p>Photographie, vidéo, diffusion en direct et production d’événements: mariages, cérémonies de dot, hommages, conférences. Basés au Burundi, au service de vos moments les plus importants.</p>
+<div class="row"><a class="btn r" href="https://wa.me/25762896787?text=Bonjour%20Premium%20Studio%20Services%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener">Écrire sur WhatsApp</a><a class="btn" href="#portfolio">Voir nos réalisations</a></div></div>
+<div class="reel"><video src="assets/intro.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Animation Premium Studio Services"></video></div></div></section>
+
+<section id="apropos" class="alt"><div class="w about"><div><h2>Un studio média complet</h2><p>Premium Studio Services réunit photographes, vidéastes et techniciens autour d’un même objectif: raconter vos événements avec soin et élégance.</p></div>
+<div><p>De la couverture photo d’un mariage à la diffusion en direct d’une cérémonie pour les proches qui vivent loin, nous couvrons l’image, le son, le montage et la projection. Chaque projet est suivi par la même équipe, du premier échange à la livraison des souvenirs.</p><p>Albums, films, replays: vos souvenirs sont livrés prêts à être gardés et partagés.</p></div></div></section>
+
+<section id="services"><div class="w"><h2>Nos services</h2><p class="lead">Chaque service peut être demandé directement par WhatsApp, avec le service déjà précisé dans le message.</p><div class="sv" id="sv"></div></div></section>
+
+<section id="portfolio" class="alt"><div class="w"><h2>Portfolio</h2><p class="lead">Choisissez une catégorie. Cliquez sur une image pour l’afficher en plein écran.</p><div class="chips" id="chips"></div><div class="pg" id="pg"></div></div></section>
+
+<section id="evenements"><div class="w"><h2>Événements et direct</h2><p class="lead">Nos prochaines couvertures, avec diffusion en direct sur notre chaîne YouTube.</p>
+<div class="ev"><img src="assets/faire-part.jpg" alt="Faire-part: cérémonies de levée de deuil de Simbare Cassien, 20 décembre 2026" loading="lazy">
+<div><h3>Levée de deuil de M. Simbare Cassien</h3><p>Dimanche 20 décembre 2026</p><p>Messe à 12h00, Chapelle des pères Dominicains, Kinanira IV. Réception à 13h00, La Détente.</p>
+<div class="cd" id="cd" aria-live="off"><div><b id="d">0</b><small>jours</small></div><div><b id="h">0</b><small>heures</small></div><div><b id="m">0</b><small>min</small></div><div><b id="s">0</b><small>sec</small></div></div>
+<div class="row"><a class="btn r" href="https://www.youtube.com/live/e6wCK96zO6Y" target="_blank" rel="noopener">Voir la cérémonie sur YouTube</a><a class="btn" href="https://www.youtube.com/@PremiumStudioServices?sub_confirmation=1" target="_blank" rel="noopener">S’abonner à la chaîne</a></div></div></div></div></section>
+
+<section class="cta" id="contact"><div class="w"><h2>Vous voulez vivre cette expérience ? Créons votre prochain événement.</h2>
+<div class="ct"><form id="f"><input name="n" placeholder="Votre nom" required aria-label="Votre nom"><select name="s" id="fs" aria-label="Service souhaité"></select><input name="d" placeholder="Date de l’événement" aria-label="Date de l’événement"><textarea name="m" rows="4" placeholder="Parlez-nous de votre projet" aria-label="Message"></textarea><button class="btn r" type="submit">Envoyer par WhatsApp</button></form>
+<div class="ci"><a href="https://wa.me/25762896787" target="_blank" rel="noopener"><small>WhatsApp</small>+257 62 89 67 87</a><a href="tel:+25762896787"><small>Appeler</small>+257 62 89 67 87</a><a href="https://www.youtube.com/@PremiumStudioServices" target="_blank" rel="noopener"><small>YouTube</small>@PremiumStudioServices</a><a href="https://premiumstudioservices.pages.dev"><small>Site web</small>premiumstudioservices.pages.dev</a></div></div></div></section>
+</main>
+<footer><div class="w"><span>© 2026 Premium Studio Services</span><span>We Capture Moments. We Create Memories.</span></div></footer>
+<a class="wa" href="https://wa.me/25762896787?text=Bonjour%20Premium%20Studio%20Services" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-1.600-.8-2.600-1.400-3.700-3.200-.3-.5.3-.4.800-1.400.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.500.8.600-.1 1.700-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm0 18.200c-1.500 0-2.900-.4-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1 1 12 20.200z"/></svg></a>
+<div id="lb" role="dialog" aria-label="Aperçu"><img alt=""></div>
+<script>
+// Contenu éditable: remplacez ces listes par vos données Supabase (voir notes de livraison).
+const WA="25762896787";
+const SV=[["Photographie professionnelle","Portraits, famille, mode et reportage, avec retouche soignée."],["Mariage: photo et vidéo","Du civil à la réception, un film et un album à la hauteur du jour.","g"],["Dot et cérémonies traditionnelles","Couverture respectueuse des rites et des familles.","g"],["Deuil et hommages","Couverture discrète des levées de deuil et cérémonies de mémoire."],["Photographie d’entreprise","Équipes, produits, lancements et rapports annuels."],["Photo et vidéo d’événements","Soirées, anniversaires, remises de prix, inaugurations."],["Diffusion en direct","Streaming YouTube multi-caméras pour les proches à distance."],["Conférences et production","Captation, son, projection et régie pour vos rencontres."],["Présentations PowerPoint","Conception visuelle et mise en forme de vos présentations."],["Montage et post-production","Montage, étalonnage, sous-titres et habillage sonore."],["Vidéos promotionnelles","Spots et contenus pour réseaux sociaux et télévision."],["Albums et souvenirs numériques","Albums imprimés, galeries privées et archives numériques."]];
+const CAT=["Mariages","Dot","Deuil et hommages","Événements d’entreprise","Conférences","Photographie","Vidéographie","Événements spéciaux"];
+const IT=[{c:"Deuil et hommages",t:"Faire-part: levée de deuil, déc. 2026",i:"assets/faire-part.jpg"}];
+const sv=document.getElementById("sv"),fs=document.getElementById("fs");
+SV.forEach(s=>{const a="https://wa.me/"+WA+"?text="+encodeURIComponent("Bonjour, je souhaite un devis pour: "+s[0]);sv.insertAdjacentHTML("beforeend",`<div class="${s[2]||""}"><h3>${s[0]}</h3><p>${s[1]}</p><a href="${a}" target="_blank" rel="noopener">Demander ce service</a></div>`);fs.add(new Option(s[0],s[0]))});
+const chips=document.getElementById("chips"),pg=document.getElementById("pg"),lb=document.getElementById("lb");let cur="Tous";
+function draw(){pg.innerHTML="";const l=IT.filter(x=>cur=="Tous"||x.c==cur);l.forEach(x=>{const b=document.createElement("button");b.className="pi has";b.innerHTML=`<img src="${x.i}" alt="${x.t}" loading="lazy"><span>${x.t}</span>`;b.onclick=()=>{lb.querySelector("img").src=x.i;lb.classList.add("on")};pg.append(b)});
+if(!l.length||cur!="Tous"||1){const e=document.createElement("div");e.className="pi em";e.textContent="Nouvelles réalisations bientôt";pg.append(e)}
+[...chips.children].forEach(c=>c.setAttribute("aria-pressed",c.textContent==cur))}
+["Tous",...CAT].forEach(c=>{const b=document.createElement("button");b.textContent=c;b.onclick=()=>{cur=c;draw()};chips.append(b)});draw();
+lb.onclick=()=>lb.classList.remove("on");addEventListener("keydown",e=>e.key=="Escape"&&lb.classList.remove("on"));
+const mb=document.getElementById("mb"),nav=document.getElementById("nav");mb.onclick=()=>{const o=nav.classList.toggle("on");mb.setAttribute("aria-expanded",o)};nav.onclick=()=>nav.classList.remove("on");
+const T=new Date("2026-12-20T12:00:00+02:00");function tick(){let s=Math.max(0,Math.floor((T-Date.now())/1000));const v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60};for(const k in v)document.getElementById(k).textContent=v[k]}tick();setInterval(tick,1000);
+document.getElementById("f").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const t=`Bonjour, je suis ${f.get("n")}. Service: ${f.get("s")}. Date: ${f.get("d")||"à définir"}. ${f.get("m")}`;open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank")};
+</script></body></html>
