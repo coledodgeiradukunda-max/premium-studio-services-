@@ -1,6 +1,6 @@
 # Premium Studio Services
-Site statique (Cloudflare Pages) + administration (/admin.html) branchée sur Supabase.
-1. Supabase > SQL Editor: exécuter supabase.sql (changer l'email admin avant).
-2. Supabase > Authentication > Users: créer l'utilisateur admin. Désactiver les inscriptions publiques.
-3. Remplir config.js (URL du projet + clé anon publique).
-4. Envoyer sur GitHub: Cloudflare redéploie seul.
+Site statique (Cloudflare Pages) + administration /admin.html (Supabase).
+1. SQL Editor: exécuter supabase.sql (email admin modifié), puis supabase-v2.sql.
+2. Authentication: créer l'utilisateur admin; désactiver les inscriptions publiques.
+3. config.js: URL du projet + clé anon publique.
+4. GitHub: Cloudflare redéploie seul.
